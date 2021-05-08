@@ -9,7 +9,7 @@ Python, Arduino, C++, HTML, CSS, Javascript, Docker
 
 # Skuadra
 Si te behesh pjese e skuadres?
-Mjafton te na bashkoheni ne [Diskord](https://discord.gg/b5XKyz39) dhe shkruani ne General ne lidhje me projektin. 
+Mjafton te na bashkoheni ne [Discord](https://discord.gg/b5XKyz39) dhe shkruani ne General ne lidhje me projektin. 
 
 [Bus tracker current team](https://github.com/orgs/HackerspaceAlbania/people)
 # Funksionimi
